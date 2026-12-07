@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-07T07:11:04",
+  "generated_at": "2026-12-08T07:10:53",
   "period": {
     "start": "2026-09-21",
-    "end": "2026-12-07",
-    "days": 78
+    "end": "2026-12-08",
+    "days": 79
   },
   "metric": "정상적으로 열리는 이미지 수 / 만들기로 한 이미지 수",
   "calendar": {
     "opened": 96,
-    "planned": 468,
-    "rate": 0.2051
+    "planned": 474,
+    "rate": 0.2025
   },
   "gate_passed": {
     "opened": 96,
@@ -20,7 +20,7 @@
   "status_counts": {
     "awaiting_human_review": 14,
     "expired_no_review": 2,
-    "missing": 54,
+    "missing": 55,
     "needs_human": 7,
     "verify_failed": 1
   },
@@ -78,7 +78,8 @@
     "2026-12-04",
     "2026-12-05",
     "2026-12-06",
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-08"
   ],
   "decisions": {
     "approved": 0,
@@ -88,7 +89,7 @@
   },
   "recent_rejects": [],
   "latest": {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "folder": "",
     "status": "missing",
     "opened": 0,
@@ -96,14 +97,6 @@
     "reason": ""
   },
   "last_7_days": [
-    {
-      "date": "2026-12-01",
-      "folder": "",
-      "status": "missing",
-      "opened": 0,
-      "decision": "",
-      "reason": ""
-    },
     {
       "date": "2026-12-02",
       "folder": "",
@@ -146,6 +139,14 @@
     },
     {
       "date": "2026-12-07",
+      "folder": "",
+      "status": "missing",
+      "opened": 0,
+      "decision": "",
+      "reason": ""
+    },
+    {
+      "date": "2026-12-08",
       "folder": "",
       "status": "missing",
       "opened": 0,
