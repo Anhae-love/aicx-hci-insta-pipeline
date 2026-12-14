@@ -1,0 +1,18 @@
+{
+  "title": ["Pov. 수십 번 추구미 바뀌는 나"],
+  "looks": [
+    {"clip": "clips/look01.mp4", "label": "", "seconds": 4},
+    {"clip": "clips/look02.mp4", "label": "", "seconds": 4},
+    {"clip": "clips/look03.mp4", "label": "", "seconds": 4}
+  ],
+  "transition": "slideleft",
+  "transition_sec": 0.3,
+  "style": {
+    "title_y": 0.72,
+    "title_size": 68,
+    "stroke": 0,
+    "shadow": true
+  },
+  "cta": "",
+  "output": "ryeowon_v3.mp4"
+}
